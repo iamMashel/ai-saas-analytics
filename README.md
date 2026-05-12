@@ -1,6 +1,3 @@
-Here is a strong `README.md` for your project. You can paste it directly into your `README.md`.
-
-````markdown
 # AI SaaS Analytics Backend
 
 A production-style backend project for learning and practicing SQL, PostgreSQL, FastAPI, SQLAlchemy, Alembic, Docker, and API-based analytics.
